@@ -1,0 +1,322 @@
+/* Main application styles */
+
+Screen {
+    background: #1a1a1a;
+}
+
+/* Header styling */
+Header {
+    background: #2d2d2d;
+    color: #ffffff;
+    dock: top;
+    height: 3;
+}
+
+/* Footer styling */
+Footer {
+    background: #2d2d2d;
+    color: #cccccc;
+    dock: bottom;
+    height: 1;
+}
+
+/* Sidebar styling */
+.sidebar {
+    dock: left;
+    width: 30;
+    background: #252525;
+    border-right: solid #404040;
+}
+
+.sidebar.hidden {
+    display: none;
+}
+
+/* Main content area */
+#main-content {
+    background: #1a1a1a;
+    min-height: 100%;
+}
+
+/* Query editor styling */
+#query-editor {
+    height: 40%;
+    border: solid #404040;
+    background: #1e1e1e;
+}
+
+.editor-title {
+    background: #2d2d2d;
+    color: #ffffff;
+    padding: 0 1;
+    text-style: bold;
+}
+
+#sql-editor {
+    height: 1fr;
+    background: #1e1e1e;
+    color: #f8f8f2;
+}
+
+/* Results area styling */
+#results-container {
+    height: 60%;
+    border: solid #404040;
+    background: #1e1e1e;
+}
+
+.results-title {
+    background: #2d2d2d;
+    color: #ffffff;
+    padding: 0 1;
+    text-style: bold;
+}
+
+#results-data-table {
+    background: #1e1e1e;
+    color: #f8f8f2;
+}
+
+#results-data-table > .datatable--header {
+    background: #2d2d2d;
+    color: #ffffff;
+    text-style: bold;
+}
+
+#results-data-table > .datatable--cursor {
+    background: #404040;
+}
+
+.empty-state {
+    color: #888888;
+    text-align: center;
+    padding: 2;
+    text-style: italic;
+}
+
+/* Database browser styling */
+#database-tree {
+    background: #252525;
+    color: #f8f8f2;
+    height: 1fr;
+}
+
+.browser-title, .history-title {
+    background: #2d2d2d;
+    color: #ffffff;
+    padding: 0 1;
+    text-style: bold;
+}
+
+#connection-status {
+    padding: 0 1;
+    margin: 1 0;
+}
+
+.status-disconnected {
+    color: #ff6b6b;
+}
+
+.status-connecting {
+    color: #ffa500;
+}
+
+.status-connected {
+    color: #51cf66;
+}
+
+.status-warning {
+    color: #ffd43b;
+}
+
+.status-error {
+    color: #ff6b6b;
+}
+
+/* Query history styling */
+#history-list {
+    height: 1fr;
+    background: #252525;
+}
+
+#history-list ListItem {
+    padding: 1;
+    margin: 0 0 1 0;
+    background: #2d2d2d;
+    color: #f8f8f2;
+}
+
+#history-list ListItem:hover {
+    background: #404040;
+}
+
+#history-list ListItem Label {
+    background: transparent;
+    color: #f8f8f2;
+}
+
+/* Status bar styling */
+#status-bar {
+    dock: bottom;
+    height: 1;
+    background: #2d2d2d;
+    color: #cccccc;
+    padding: 0 1;
+}
+
+#status-message {
+    width: 1fr;
+    background: transparent;
+}
+
+.status-ready {
+    color: #cccccc;
+}
+
+.status-working {
+    color: #ffa500;
+}
+
+.status-success {
+    color: #51cf66;
+}
+
+.status-error {
+    color: #ff6b6b;
+}
+
+.status-warning {
+    color: #ffd43b;
+}
+
+#connection-info, #query-info {
+    background: transparent;
+    color: #888888;
+    margin: 0 1;
+    text-align: right;
+}
+
+/* Tabbed content styling */
+TabbedContent {
+    background: #252525;
+}
+
+TabbedContent > Tabs {
+    background: #2d2d2d;
+}
+
+TabbedContent > ContentSwitcher {
+    background: #252525;
+}
+
+TabPane {
+    background: #252525;
+}
+
+/* Tree styling */
+Tree {
+    scrollbar-color: #404040;
+    scrollbar-color-hover: #606060;
+    scrollbar-color-active: #808080;
+}
+
+/* DataTable styling */
+DataTable {
+    scrollbar-color: #404040;
+    scrollbar-color-hover: #606060;
+    scrollbar-color-active: #808080;
+}
+
+/* ListView styling */
+ListView {
+    scrollbar-color: #404040;
+    scrollbar-color-hover: #606060;
+    scrollbar-color-active: #808080;
+}
+
+/* Hidden utility class */
+.hidden {
+    display: none;
+}
+
+/* Configuration Screen Styles */
+#config-grid {
+    grid-size: 1;
+    grid-gutter: 1;
+    align: center middle;
+    width: 80;
+    max-width: 60;
+    height: auto;
+    background: #2d2d2d;
+    border: thick #404040;
+}
+
+#config-form {
+    padding: 2;
+    height: auto;
+}
+
+.config-title {
+    text-align: center;
+    text-style: bold;
+    color: #ffffff;
+    margin: 0 0 2 0;
+    padding: 1;
+    background: #404040;
+}
+
+.section-title {
+    text-style: bold;
+    color: #51cf66;
+    margin: 2 0 1 0;
+    border-bottom: solid #404040;
+    padding-bottom: 1;
+}
+
+.field-row {
+    height: 3;
+    margin: 0 0 1 0;
+    align: left middle;
+}
+
+.field-label {
+    width: 15;
+    color: #cccccc;
+    padding: 0 1;
+    text-align: right;
+}
+
+.field-row Input {
+    width: 1fr;
+    margin: 0 0 0 1;
+}
+
+.field-row Select {
+    width: 1fr;
+    margin: 0 0 0 1;
+}
+
+.button-row {
+    margin: 3 0 1 0;
+    height: 3;
+    align: center middle;
+}
+
+.button-row Button {
+    margin: 0 1;
+}
+
+.status-message {
+    text-align: center;
+    padding: 1;
+    margin: 1 0 0 0;
+    min-height: 3;
+}
+
+.status-success {
+    color: #51cf66;
+}
+
+.status-error {
+    color: #ff6b6b;
+}
